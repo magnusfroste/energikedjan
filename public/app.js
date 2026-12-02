@@ -34,13 +34,17 @@ function enhet(key) {
   const g = '#6E6758', blå = '#3B6BE0', teal = '#129B8C', guld = '#E8B94A', röd = '#C9453D', brun = '#8A5A33';
   const inre = {
     boll: `
+      <rect x="28" y="20" width="12" height="160" fill="#E4DAC6"/>
+      <path d="M40 82 h40 l-40 34z" fill="${g}"/>
       <rect x="40" y="70" width="130" height="12" rx="4" fill="${brun}"/>
       <circle cx="200" cy="60" r="22" fill="${röd}"/>
+      <path d="M186 50 q14 -10 28 0" stroke="#fff" stroke-width="3" fill="none" opacity=".6" stroke-linecap="round"/>
       <path d="M200 96 l0 26 M188 108 l12 14 l12 -14" stroke="${teal}" stroke-width="4" fill="none" stroke-linecap="round"/>`,
     cykel: `
       <circle cx="120" cy="130" r="34" fill="none" stroke="${g}" stroke-width="6"/>
       <circle cx="270" cy="130" r="34" fill="none" stroke="${g}" stroke-width="6"/>
-      <path d="M120 130 l45 -55 h60 l45 55 M165 75 h20 M165 75 l-30 55" stroke="${blå}" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M120 130 l45 -55 h60 l45 55 M165 75 l-30 55 M165 75 l-8 -18 M225 75 l-6 -24" stroke="${blå}" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M144 55 h26 M208 48 h24" stroke="${g}" stroke-width="8" stroke-linecap="round"/>
       <rect x="255" y="118" width="34" height="10" rx="5" fill="${röd}"/>`,
     ficklampa: `
       <rect x="60" y="80" width="120" height="46" rx="10" fill="${guld}"/>
@@ -57,34 +61,40 @@ function enhet(key) {
       <path d="M200 150 q-34 -30 -12 -62 q6 18 20 22 q-8 -34 16 -52 q4 34 22 46 q18 -20 12 -40 q26 40 8 66 q-12 16 -36 20z" fill="${röd}"/>
       <path d="M200 150 q-16 -18 -6 -38 q10 12 16 4 q6 -12 2 -26 q20 24 6 48z" fill="${guld}"/>`,
     vattenkraft: `
-      <path d="M40 60 h120 v84 h-120z" fill="#B9D4E8" opacity=".55"/>
-      <path d="M40 60 h120" stroke="${g}" stroke-width="6"/>
-      <path d="M120 84 q40 10 42 60" stroke="${blå}" stroke-width="7" fill="none"/>
+      <path d="M40 60 h120 v116 h-120z" fill="#B9D4E8"/>
+      <path d="M40 60 q20 -6 40 0 t40 0 t40 0" stroke="${blå}" stroke-width="4" fill="none"/>
+      <path d="M160 40 h18 l22 136 h-40z" fill="#A8A293" stroke="${g}" stroke-width="3"/>
+      <path d="M168 150 h12 q34 0 44 -18" stroke="${blå}" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M40 176 h330" stroke="${g}" stroke-width="4"/>
       <circle cx="250" cy="132" r="34" fill="none" stroke="${teal}" stroke-width="7"/>
       <path d="M250 98 v68 M216 132 h68 M226 108 l48 48 M274 108 l-48 48" stroke="${teal}" stroke-width="5"/>`,
     dynamo: `
       <circle cx="130" cy="120" r="40" fill="none" stroke="${g}" stroke-width="7"/>
+      <path d="M130 80 v80 M90 120 h80 M102 92 l56 56 M158 92 l-56 56" stroke="${g}" stroke-width="2"/>
       <circle cx="130" cy="120" r="12" fill="${g}"/>
       <circle cx="250" cy="120" r="20" fill="${guld}" stroke="${g}" stroke-width="3"/>
       <rect x="176" y="112" width="46" height="16" rx="4" fill="${g}"/>
-      <path d="M250 100 q-14 20 0 40" stroke="${guld}" stroke-width="4" fill="none"/>`,
+      <path d="M250 100 q-14 20 0 40" stroke="${guld}" stroke-width="4" fill="none"/>
+      <path d="M270 112 l70 -26 v68 l-70 -26z" fill="#FFF3C4" opacity=".9"/>`,
     solpanel: `
       <circle cx="80" cy="60" r="26" fill="${guld}"/>
       <path d="M80 18 v-6 M80 108 v6 M38 60 h-6 M128 60 h6 M50 30 l-5 -5 M110 90 l5 5 M110 30 l5 -5 M50 90 l-5 5" stroke="${guld}" stroke-width="5" stroke-linecap="round"/>
       <rect x="180" y="46" width="140" height="70" rx="6" fill="#2E6BB0" transform="skewX(-8)"/>
       <path d="M200 46 l14 70 M240 46 l14 70 M280 46 l14 70" stroke="#9fc0e6" stroke-width="3"/>
-      <rect x="290" y="140" width="60" height="34" rx="6" fill="${g}"/>`,
+      <rect x="290" y="140" width="60" height="34" rx="6" fill="${g}"/>
+      <rect x="350" y="150" width="8" height="14" rx="2" fill="${g}"/>
+      <path d="M310 157 h12 M316 151 v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`,
     springer: `
       <circle cx="150" cy="52" r="18" fill="${brun}"/>
       <path d="M150 72 l6 44 M156 90 l34 22 M156 96 l-30 26 M162 116 l22 34 M158 116 l-24 30" stroke="${teal}" stroke-width="8" fill="none" stroke-linecap="round"/>
-      <path d="M120 46 q-24 -6 -34 12" stroke="${brun}" stroke-width="8" fill="none" stroke-linecap="round"/>`,
+      <path d="M104 70 h-34 M110 92 h-44 M106 114 h-32" stroke="#C9BEA8" stroke-width="5" fill="none" stroke-linecap="round"/>`,
     vindkraft: `
-      <path d="M120 150 l-12 -120 h84 l-12 120z" fill="#EFE7D6" stroke="${g}" stroke-width="4"/>
-      <path d="M150 30 v-18" stroke="${g}" stroke-width="8" stroke-linecap="round"/>
-      <path d="M150 24 L110 -6" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
-      <path d="M150 24 L196 -2" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
-      <path d="M150 24 L156 74" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
-      <circle cx="150" cy="24" r="9" fill="${g}"/>
+      <path d="M143 188 l4 -138 h6 l4 138z" fill="#EFE7D6" stroke="${g}" stroke-width="3"/>
+      <path d="M150 50 L150 8" stroke="${teal}" stroke-width="9" stroke-linecap="round"/>
+      <path d="M150 50 L186 71" stroke="${teal}" stroke-width="9" stroke-linecap="round"/>
+      <path d="M150 50 L114 71" stroke="${teal}" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="150" cy="50" r="8" fill="${g}"/>
+      <path d="M156 120 q50 -30 96 6" stroke="${g}" stroke-width="2" fill="none"/>
       <rect x="252" y="112" width="120" height="76" rx="6" fill="#EFE7D6" stroke="${g}" stroke-width="3"/>
       <path d="M246 116 l66 -34 l66 34z" fill="${röd}"/>
       <rect x="296" y="140" width="34" height="34" rx="4" fill="#cfe6f5" stroke="${g}" stroke-width="2"/>
